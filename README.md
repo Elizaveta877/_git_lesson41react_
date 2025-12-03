@@ -1,16 +1,60 @@
-# React + Vite
+# Проєкт: React Suspense + use() Demo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Цей проєкт демонструє використання React-хука **use()** разом із компонентами **Suspense** та **ErrorBoundary** для обробки асинхронних даних (Promise) у функціональних компонентах.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Функціонал
 
-## React Compiler
+* Отримання даних із Promise через `use()`
+* Імітація серверного запиту через затримку `setTimeout`
+* Випадкове генерування помилки для тестування Error Boundary
+* Використання `Suspense` для показу стану завантаження
+* Обробка помилок через `react-error-boundary`
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 📦 Встановлення
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Клонуйте репозиторій:
+
+```bash
+git clone <url вашого репозиторію>
+```
+
+2. Перейдіть у директорію проєкту:
+
+```bash
+cd lesson40
+```
+
+3. Встановіть залежності:
+
+```bash
+npm install
+```
+
+---
+
+## ▶️ Запуск
+
+Для старту локального сервера виконайте:
+
+```bash
+npm start
+```
+
+Після запуску проєкт буде доступний за адресою:
+
+```
+http://localhost:3000
+```
+
+---
+
+## 🌐 Демо-версія
+
+Посилання на демо: **<вставте своє посилання на Vercel / Netlify / GitHub Pages>**
+
+---
+
