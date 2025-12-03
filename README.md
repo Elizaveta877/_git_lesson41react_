@@ -54,7 +54,8 @@ http://localhost:3000
 
 ## 🌐 Демо-версія
 
-Посилання на демо: **<вставте своє посилання на Vercel / Netlify / GitHub Pages>**
+Посилання на демо: 
+git-lesson41react.vercel.app
 
 ---
 
